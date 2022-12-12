@@ -79,3 +79,4 @@ module Reg_64bit(Reg_In,        //input bus to the register
 			
 endmodule
 
+/* INFO : Issue arised due to blocking and non blocking. within the always block. values came out two clock cycles late*/
